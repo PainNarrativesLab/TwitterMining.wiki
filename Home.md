@@ -1,8 +1,8 @@
 #TwitterMining project
 ***
 
-# Project project
-This repository contains all the machinery for mining Twitter, and processing and storing the results in various databases. It also handles the back-end for storing the results of the data analysis project. 
+# Project purpose
+This project develops the machinery for mining pain-related tweets from Twitter and then processing and storing the results in various databases. It also handles the back-end for storing the results of the data analysis project. 
 
 This repository does not deal with the analysis of the material mined from Twitter (that is the purview of PainNarrativesLab/TwitterDataAnalysis).  
 
