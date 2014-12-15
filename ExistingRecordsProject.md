@@ -1,7 +1,7 @@
 # Existing Records Project
 
 ### Description
-
+The current version of the miner software has been saving tweets to a CouchDB database and Redis server. In order to efficiently deal with the data, the existing records need to be transferred to the project MySQL database. A subset of the records have already been transferred.
 
 ### Tasks
 * CouchDB record extraction
