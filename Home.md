@@ -7,8 +7,8 @@ Welcome to the PainNarrativesLab TwitterMining wiki!
 
 
 ### Open project components ###
-
 [MySQL database integration](MySQL database integration)
+
 [Updating miner](Miner update)
 
 
