@@ -7,12 +7,18 @@ This project develops the machinery for mining pain-related tweets from Twitter 
 This repository does not deal with the analysis of the material mined from Twitter (that is the purview of PainNarrativesLab/TwitterDataAnalysis).  
 
 ## Student involvement
-### Technologies
+### Technologies (programming)
 Students involved in this portion of the project will be using the following languages/technologies:
 * Python
 * MySQL databases
 * Redis key-value servers
 * CouchDB NoSQL databases
+
+### Non-programming roles
+Don't want to learn programming? You can still be involved! 
+* Literature reviewers: We need people to find relevant scholarly articles and add to our wiki.
+* Analysis discussants: Everyone is welcome to participate in discussions of results at all levels    
+
 
 ## Project components
 The following are brief descriptions of the subprojects with links to the subproject pages.
